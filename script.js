@@ -66,6 +66,10 @@ function parseText(text) {
         .replace(
             /<step>(.*?)<\/step>/g,
             '<span class="step">$1</span>'
+        )
+        .replace(
+            /<small>(.*?)<\/small>/g,
+            '<span class="small">$1</span>'
         );
 
 }
@@ -342,6 +346,30 @@ function renderDetailItem(item) {
         `;
     }
 
+    // アコーディオン
+    if (item.type === "accordion") {
+
+        const contentHtml =
+            Array.isArray(item.content)
+                ? parseText(item.content.join("<br>"))
+                : parseText(item.content);
+
+        return `
+            <div class="detail-inner-accordion">
+
+                <div class="detail-inner-accordion-header">
+                    ${item.title || ""}
+                    <span class="detail-inner-accordion-icon">></span>
+                </div>
+
+                <div class="detail-inner-accordion-content">
+                    ${contentHtml}
+                </div>
+
+            </div>
+        `;
+    }
+
     // 表
     if (item.type === "table") {
 
@@ -491,6 +519,11 @@ function openSectionModal(gameId, sectionTitle) {
 
         document.getElementById("modal-description").innerHTML =
             modalHtml;
+
+        document.getElementById("modal-description").innerHTML =
+            modalHtml;
+
+        setupDetailInnerAccordion();
     }
 
 
@@ -601,7 +634,35 @@ function setupFaqAccordion() {
 
 }
 
+function setupDetailInnerAccordion() {
 
+    const accordions =
+        document.querySelectorAll(
+            ".detail-inner-accordion-header"
+        );
+
+    accordions.forEach(item => {
+
+        item.addEventListener("click", () => {
+
+            const content =
+                item.nextElementSibling;
+
+            if (content.style.maxHeight) {
+
+                content.style.maxHeight = null;
+
+            } else {
+
+                content.style.maxHeight =
+                    content.scrollHeight + "px";
+            }
+
+        });
+
+    });
+
+}
 
 // 初期表示
 loadData();

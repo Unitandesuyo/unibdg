@@ -624,3 +624,50 @@ body::before {
 .detail-table tr:nth-child(even) {
     background: #f7f7f7;
 }
+
+.detail-inner-accordion {
+    margin: 12px 0;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.detail-inner-accordion-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 12px;
+
+    background: #f5f5f5;
+
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.detail-inner-accordion-content {
+    max-height: 0;
+    overflow: hidden;
+
+    transition: max-height 0.3s ease;
+
+    padding: 0 12px;
+
+    text-align: left;
+    line-height: 1.7;
+}
+
+.detail-inner-accordion-content.open {
+    padding: 12px;
+}
+
+.detail-inner-accordion-icon {
+    transition: transform 0.3s;
+}
+
+.small {
+    display: block;
+    font-size: 0.85rem;
+    color: #666;
+    margin-top: 4px;
+}
