@@ -4,6 +4,10 @@
         "file": "data/bdg/saboteur.json"
     },
     {
+        "id": "omaroke",
+        "file": "data/bdg/omaroke.json"
+    },
+    {
         "id": "cantstop",
         "file": "data/bdg/cantstop.json"
     },
