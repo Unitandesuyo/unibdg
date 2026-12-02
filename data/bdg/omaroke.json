@@ -533,24 +533,47 @@
                 "modalType": "detail",
                 "content": [
                     {
-                        "title": "",
+                        "title": "イベントカード",
+                        "type": "",
                         "layout": [
                             {
                                 "type": "text",
-                                "fontSize": "",
+                                "title": "",
+                                "content": []
+                            },
+                            {
+                                "type": "accordion",
+                                "title": "カモネギのいたずら･･･6枚",
                                 "content": [
-                                    ""
+                                    "内訳　☀️:/⛅:1枚/🌧️:2枚/⛈️⚡:3枚",
+                                    "効果"
+                                ]
+                            },
+                            {
+                                "type": "accordion",
+                                "title": "･･･枚",
+                                "content": [
+                                    "内訳　☀️:枚/⛅:枚/🌧️:枚/⛈️⚡:枚",
+                                    "効果"
                                 ]
                             }
                         ]
                     },
                     {
-                        "title": "",
+                        "title": "もちもの",
+                        "type": "",
                         "layout": [
                             {
-                                "type": "",
+                                "type": "text",
+                                "title": "",
+                                "content": []
+                            },
+                            {
+                                "type": "accordion",
+                                "title": "･･･枚",
                                 "content": [
-                                    ""
+                                    "内訳　☀️:枚/⛅:枚/🌧️:枚/⛈️⚡:枚",
+                                    "効果"
                                 ]
                             }
                         ]
