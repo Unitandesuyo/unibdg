@@ -533,13 +533,15 @@
                 "modalType": "detail",
                 "content": [
                     {
-                        "title": "イベントカード",
+                        "title": "",
                         "type": "",
                         "layout": [
                             {
                                 "type": "text",
                                 "title": "",
-                                "content": []
+                                "content": [
+                                    ""
+                                ]
                             },
                             {
                                 "type": "accordion",
@@ -566,7 +568,9 @@
                             {
                                 "type": "text",
                                 "title": "",
-                                "content": []
+                                "content": [
+                                    ""
+                                ]
                             },
                             {
                                 "type": "accordion",
